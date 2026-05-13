@@ -36,3 +36,6 @@ Create the infrastructure on AWS:
 terraform apply
 
 Upload an image to the proje-raw-images bucket and check the proje-optimized-images bucket!
+you might want to look :
+<img width="1896" height="143" alt="Ekran görüntüsü 2026-05-13 173357" src="https://github.com/user-attachments/assets/b3a3b6c5-3789-44de-9bc0-3d4a2a807079" />
+<img width="1849" height="111" alt="Ekran görüntüsü 2026-05-13 173343" src="https://github.com/user-attachments/assets/eb4558db-aa7f-4942-89d9-62c88412f26c" />
